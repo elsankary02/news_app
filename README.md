@@ -18,7 +18,7 @@ Stay updated with the latest news, explore different categories, and discover ar
 
 <div align="center">
 
-<!-- Add your application screenshots here -->
+![News App Showcase](image/news-app-showcase.png)
 
 </div>
 
